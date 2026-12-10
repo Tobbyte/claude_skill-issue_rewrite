@@ -62,3 +62,7 @@ Ask Claude to clean up or rewrite your issues. It scaffolds a run
 directory in your project (`init_run.py`) that holds its own copy of
 the tool, tests and prompts, so another issue format is a local edit of
 `check_format` and its tests (`references/changing-the-format.md`).
+
+## License
+
+MIT — see [LICENSE](LICENSE).
