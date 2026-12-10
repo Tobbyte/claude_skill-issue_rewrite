@@ -1,0 +1,20 @@
+{
+  "_doc": "Test fixture: the invented repo acme/notes. Format keys not given take the defaults.",
+  "repo": "acme/notes",
+  "repo_root": ".",
+  "backup": "backup.md",
+  "project": "Acme Notes",
+  "ideas_issue": 20,
+  "milestones": {
+    "Stage 1": "Stage 1 — beta",
+    "Stage 2": "Stage 2 — public launch"
+  },
+  "briefing": "briefing.md",
+  "format_doc": "format.md",
+  "format": {
+    "path_dirs": ["app", "docs", "tests", "scripts", "web", ".github"],
+    "no_german": true
+  },
+  "review": {"lang": "en"},
+  "refs_skip": ["docs/decisions.md", "docs/history/"]
+}

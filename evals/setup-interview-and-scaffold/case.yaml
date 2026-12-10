@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: setup-interview-and-scaffold
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  Claude treats the request as the issue-rewrite workflow: proposes a concrete
+  issue format that the owner may change, scaffolds a run directory with the
+  tool, asks about what is postponed on purpose (briefing) and how closing is
+  handled, plans a backup committed and pushed before any write, and writes
+  nothing to GitHub.
