@@ -1,4 +1,4 @@
-# claude_skill-issue-rewrite
+# claude_skill-issue_rewrite
 
 A Claude Code skill that rewrites a whole GitHub issue backlog into one
 fixed format without losing content: backup, drafting agents, format
@@ -12,7 +12,7 @@ final apply via `gh`.
 Symlink the folder into your user skills:
 
 ```bash
-ln -s /path/to/claude_skill-issue-rewrite ~/.claude/skills/issue-rewrite
+ln -s /path/to/claude_skill-issue_rewrite ~/.claude/skills/issue-rewrite
 ```
 
 Requires `gh` ≥ 2.105 (logged in), Python ≥ 3.10 with `pytest`
